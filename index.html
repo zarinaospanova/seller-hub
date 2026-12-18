@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seller Hub — прибыль на Ozon, Wildberries и Kaspi</title>
+<meta name="claude:search" content="Seller Hub is a profit analytics dashboard for marketplace sellers on Ozon, Wildberries and Kaspi, shown with a fictional demo store. After a demo sign-in the user sees role-based home screens, a payout calendar, a fees calculator, unit economics, stock planning, an admin panel and an AI chat assistant in Russian, Kazakh and English. Light mint-blue design with a dark mode, similar to a seller cabinet or BI dashboard.">
+<meta name="description" content="Seller Hub: profit analytics for sellers on Ozon, Wildberries and Kaspi — payouts calendar, commissions, unit economics, AI assistant.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322c493'/%3E%3Cstop offset='1' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M18 17v-3a8 8 0 0116 0v3' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linecap='round'/%3E%3Crect x='8' y='17' width='36' height='30' rx='9' fill='url(%23g)'/%3E%3Cpath d='M16 38l7-7 5 4 9-9M32 26h5v5' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{const th=JSON.parse(localStorage.getItem('sp_theme'));if(th)document.documentElement.dataset.theme=th}catch(e){}</script>
+</head>
+<body>
+
+<!-- ============ LOGIN / REGISTER ============ -->
+<section id="login" hidden>
+  <div class="lhero">
+    <div class="toprow"><a class="logo" href="#"><span class="mark"></span>Seller Hub</a><div id="lLang"></div></div>
+    <h1 data-i="lTitle"></h1>
+    <p data-i="lLead"></p>
+    <div class="feat" id="lFeat"></div>
+    <div id="lIll"></div>
+  </div>
+  <div class="lside">
+    <div class="lcard">
+      <div class="toprow"><h2 id="lH"></h2><button class="iconbtn" id="lTheme" type="button"></button></div>
+      <p class="mut" id="lSub" style="margin:4px 0 0"></p>
+      <form id="fLogin" autocomplete="on">
+        <label class="fl" for="lEmail">Email</label><input class="inp" id="lEmail" type="email" required autocomplete="username">
+        <div id="regName" hidden><label class="fl" for="rName" data-i="yourName"></label><input class="inp" id="rName" autocomplete="name"><label class="fl" for="rStore" data-i="storeNameL"></label><input class="inp" id="rStore"></div>
+        <label class="fl" for="lPass" data-i="password"></label><input class="inp" id="lPass" type="password" required autocomplete="current-password">
+        <div class="err" id="lErr" role="alert"></div>
+        <button class="btn" type="submit" id="lBtn"></button>
+      </form>
+      <p style="margin:12px 0 0;text-align:center;font-size:14px"><span id="lSw1" class="mut"></span> <a href="#" id="lSwitch"></a></p>
+      <div class="demo" id="demoBox"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APP ============ -->
+<div id="app" hidden>
+  <aside class="side" id="side">
+    <a class="logo" href="#home"><span class="mark"></span>Seller Hub</a>
+    <button class="storebtn" id="storeBtn" type="button"></button>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="sidefoot">
+      <div class="aicard"><b id="sideAiT"></b><p id="sideAiP"></p><button type="button" id="sideAiB"></button></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <button class="iconbtn burger" id="burger" type="button" aria-label="Menu"></button>
+      <div class="searchbox" id="searchBtn" role="button" tabindex="0"></div>
+      <div class="tsp"></div>
+      <div class="fx" id="fxBox"></div>
+      <div id="curSeg"></div>
+      <div id="langSeg"></div>
+      <button class="iconbtn" id="themeBtn" type="button"></button>
+      <button class="iconbtn" id="bellBtn" type="button"></button>
+      <button class="user" id="userBtn" type="button"></button>
+    </header>
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<div id="modal" hidden></div>
+<div id="palette" hidden></div>
+<div id="notif" hidden></div>
+<div id="tour" hidden></div>
+<div id="tipbox" hidden></div>
+<div id="toasts"></div>
+<button id="aiFab" type="button" hidden></button>
+<section id="aiPanel" hidden></section>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/views.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
