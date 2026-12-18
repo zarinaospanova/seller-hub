@@ -1,4 +1,4 @@
-"""Build data.json for the Seller Profit app from techhome.db (run after generate.py, export_ozon_report.py, translate_db.py)."""
+"""Build data.json for the Seller Hub app from techhome.db (run after generate.py, export_ozon_report.py, translate_db.py)."""
 import sqlite3, json, re, sys, os
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
 HERE = os.path.dirname(os.path.abspath(__file__))
