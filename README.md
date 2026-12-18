@@ -1,16 +1,14 @@
-# Seller Hub 2.0
+# Seller Hub
 
 Profit analytics information system for sellers on **Ozon, Wildberries and Kaspi.kz**.
-Endterm Group Project, Kazakh-British Technical University, 2026.
+Exam project, course *Basics of Information Systems*, Kazakh-British Technical University, 2026.
 
-**Live prototype:** https://seller-profit.gt.tc
+Team: **Ospanova Zarina**, **Zharylkassyn Tomiris**.
 
-Team: Ospanova Zarina, Elshibai Ulzhalgas, Ryskul Daulet, Zhakyp Amir, Boranov Daniyar.
+## Features
 
-## What's new in 2.0
-
-- New light design (mint → blue), day / night mode, original illustrations, mobile layout.
-- A separate home screen for each role (director, analyst, manager, accountant) — the key number first, details on click.
+- Light design (mint → blue), day / night mode, original illustrations, mobile layout.
+- A separate home screen for each role (director, analyst, manager, accountant): the key number first, details on click.
 - **AI assistant** (chat, bottom right) in Russian, Kazakh and English: payouts, "how much will I get", fees, profit, losing products, why profit changed, stock, ads, tax, prices. It answers in the language of the question and works offline.
 - **AI briefing**: 3 lines per role at the top of the home screen.
 - **Search** (`Ctrl+K` or `/`): pages, products/SKU, orders (by number), team, tasks, cost items, help.
@@ -21,6 +19,13 @@ Team: Ospanova Zarina, Elshibai Ulzhalgas, Ryskul Daulet, Zhakyp Amir, Boranov D
 - Seller registration, several stores per user, store switcher.
 - Live exchange rates ₸ / ₽ / $ / € (free API, cached; offline → last saved).
 - Notifications, guided tour, CSV export (Excel / 1C), PDF via print, CSV import.
+
+## Team and contribution
+
+| Member | Role | Parts |
+|---|---|---|
+| Ospanova Zarina | Project manager · back-end & data analyst | Project management and requirements; database (16 tables, 10 SQL queries); profit, payout and unit-economics engine (`js/core.js`); AI assistant logic (`js/ai.js`); competitive analysis, SWOT, use-case and ER diagrams |
+| Zharylkassyn Tomiris | Front-end developer · UX/UI designer | Interface, design system, logo, light / dark mode; role home screens, charts and payout calendar; Ctrl+K search and notifications; admin panel with CRUD and roles; translations RU / KZ / EN |
 
 ## Demo accounts
 
@@ -36,8 +41,8 @@ Password for all accounts: `demo2026` (or just click an account on the login pag
 
 ## How to run
 
-- **Hosting:** upload all files (keep the folders) to any static hosting.
-- **Offline (exam):** open `index.html` in Chrome — the data is bundled in `js/data.js`, so no server or internet is needed. Without internet the fonts fall back to system fonts and exchange rates use the last saved values.
+- **GitHub Pages:** Settings → Pages → branch `main`.
+- **Offline:** open `index.html` in Chrome. The data is bundled in `js/data.js`, so no server or internet is needed. Without internet the fonts fall back to system fonts and exchange rates use the last saved values.
 - Settings → "Reset demo data" clears all demo changes.
 
 ## Code structure
@@ -48,14 +53,14 @@ Password for all accounts: `demo2026` (or just click an account on the login pag
 | `assets/style.css` | Design system, light and dark themes |
 | `js/i18n.js` | All texts in Russian, Kazakh, English |
 | `js/core.js` | State, data model, P&L aggregation, payouts, unit economics, stock, currency |
-| `js/ui.js` | Icons, illustrations, charts (SVG), modal, toast |
+| `js/ui.js` | Icons, illustrations, charts (SVG), logo, avatars, modal, toast |
 | `js/views.js` | Pages: role home screens, payouts, reports, products, fees, stock, tasks, taxes |
 | `js/admin.js` | Admin panel, connection wizard, store switcher, settings |
 | `js/ai.js` | AI assistant (intents in 3 languages) and daily briefing |
 | `js/app.js` | Login / registration, shell, router, search, notifications, tour |
 | `js/data.js` | The dataset (built from `data.json` by `dataset/build_js.py`) |
 | `dataset/` | SQLite database (16 tables), schema, 10 SQL queries, generators |
-| `docs/` | Reports, presentation, diagrams |
+| `docs/` | Presentation and screenshots |
 
 ## How marketplaces are connected (production design)
 
